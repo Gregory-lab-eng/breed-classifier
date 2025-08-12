@@ -12,7 +12,7 @@ import logging
 logging.basicConfig(level=logging.INFO)
 
 app = FastAPI()
-pathlib.PosixPath = pathlib.WindowsPath
+# pathlib.PosixPath = pathlib.WindowsPath
 model = load_learner('pet_breed_classifier.pkl')
 
 app.mount("/static", StaticFiles(directory="."), name="static")
