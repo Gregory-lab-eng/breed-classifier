@@ -1,6 +1,6 @@
 # 🐶 Breed Classifier
 
-A lightweight image classification project for identifying dog breeds using deep learning. Built with TensorFlow and Keras, this project demonstrates a full ML workflow—from data preprocessing to model training, evaluation, and deployment.
+A lightweight image classification project for identifying dog breeds using deep learning. Built with fast.ai library, this project demonstrates a full ML workflow—from data preprocessing to model training, evaluation, and deployment.
 
 ## 🚀 Features
 
